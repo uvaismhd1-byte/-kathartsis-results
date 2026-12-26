@@ -1,0 +1,219 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KathArtsis '27 | Results</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #090d18;
+  color: #f5f5f5;
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+}
+
+header {
+  text-align: center;
+  padding: 45px 18px 30px;
+  background: linear-gradient(180deg, #172039, #090d18);
+  border-bottom: 1px solid #30374a;
+}
+
+.logo {
+  font-size: 13px;
+  letter-spacing: 5px;
+  color: #d9b76b;
+  margin-bottom: 17px;
+}
+
+h1 {
+  font-size: clamp(30px, 8vw, 48px);
+  letter-spacing: 2px;
+  font-weight: 800;
+}
+
+.year {
+  color: #d9b76b;
+}
+
+.subtitle {
+  color: #a8afc0;
+  margin-top: 12px;
+  font-size: 13px;
+  letter-spacing: 2px;
+}
+
+main {
+  max-width: 850px;
+  margin: auto;
+  padding: 30px 18px;
+}
+
+.section-title {
+  font-size: 19px;
+  margin-bottom: 20px;
+}
+
+.section-title span {
+  color: #d9b76b;
+}
+
+.teams {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.team {
+  background: #151c2c;
+  border: 1px solid #30374a;
+  border-radius: 13px;
+  text-align: center;
+  padding: 22px 5px;
+}
+
+.team h3 {
+  font-size: 12px;
+  letter-spacing: 1px;
+  overflow-wrap: anywhere;
+}
+
+.team p {
+  font-size: 27px;
+  font-weight: bold;
+  color: #d9b76b;
+  margin: 13px 0 5px;
+}
+
+.team small {
+  color: #929bad;
+  font-size: 10px;
+}
+
+.note {
+  color: #929bad;
+  font-size: 12px;
+  text-align: center;
+  margin-top: 17px;
+}
+
+.results {
+  margin-top: 40px;
+}
+
+.search {
+  width: 100%;
+  padding: 15px;
+  margin-bottom: 17px;
+  border: 1px solid #30374a;
+  border-radius: 9px;
+  background: #151c2c;
+  color: white;
+  font-size: 14px;
+  outline: none;
+}
+
+.search:focus {
+  border-color: #d9b76b;
+}
+
+.empty {
+  background: #151c2c;
+  border: 1px solid #30374a;
+  padding: 28px 15px;
+  border-radius: 12px;
+  text-align: center;
+  color: #a8afc0;
+  line-height: 1.8;
+  font-size: 13px;
+}
+
+footer {
+  text-align: center;
+  padding: 25px 15px;
+  border-top: 1px solid #30374a;
+  color: #727d92;
+  font-size: 11px;
+  margin-top: 30px;
+}
+
+@media(max-width: 380px) {
+  .teams {
+    grid-template-columns: 1fr;
+  }
+  .team {
+    padding: 17px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">KATHARTSIS</div>
+  <h1>KATHARTSIS <span class="year">'27</span></h1>
+  <p class="subtitle">OFFICIAL RESULTS PORTAL</p>
+</header>
+
+<main>
+
+  <section>
+    <h2 class="section-title">🏆 <span>TEAM</span> LEADERBOARD</h2>
+
+    <div class="teams">
+      <div class="team">
+        <h3>ECCLESIA</h3>
+        <p>0</p>
+        <small>POINTS</small>
+      </div>
+
+      <div class="team">
+        <h3>PARRHESIA</h3>
+        <p>0</p>
+        <small>POINTS</small>
+      </div>
+
+      <div class="team">
+        <h3>ISONOMIA</h3>
+        <p>0</p>
+        <small>POINTS</small>
+      </div>
+    </div>
+
+    <p class="note">Official team scores will be updated here.</p>
+  </section>
+
+  <section class="results">
+    <h2 class="section-title">PROGRAMME <span>RESULTS</span></h2>
+
+    <input
+      class="search"
+      type="search"
+      id="search"
+      placeholder="Search programme or participant..."
+    >
+
+    <div class="empty" id="result">
+      <p>RESULTS NOT PUBLISHED YET</p>
+      <p>Official programme results will appear here.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  KATHARTSIS '27 · OFFICIAL RESULTS<br><br>
+  Celebrating Talent. Creating Memories.
+</footer>
+
+</body>
+</html>
