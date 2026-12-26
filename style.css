@@ -1,0 +1,221 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap');
+
+:root {
+  --bg: #090d18;
+  --surface: #141b2b;
+  --surface-light: #1c263a;
+  --gold: #d8b66b;
+  --text: #f5f3ed;
+  --muted: #929bad;
+  --border: rgba(255,255,255,0.09);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'DM Sans', sans-serif;
+  min-height: 100vh;
+}
+
+.container {
+  width: min(1100px, 92%);
+  margin: auto;
+}
+
+header {
+  padding: 24px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand {
+  font-weight: 800;
+  letter-spacing: 2px;
+  font-size: 18px;
+}
+
+.brand span {
+  color: var(--gold);
+}
+
+.nav-label {
+  color: var(--muted);
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+
+.hero {
+  text-align: center;
+  padding: 75px 15px 55px;
+}
+
+.eyebrow {
+  color: var(--gold);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 4px;
+  margin-bottom: 20px;
+}
+
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(38px, 8vw, 65px);
+  line-height: 1.15;
+}
+
+.hero h1 span {
+  color: var(--gold);
+}
+
+.hero p {
+  color: var(--muted);
+  margin-top: 18px;
+  font-size: 14px;
+}
+
+.section {
+  margin-bottom: 55px;
+}
+
+.section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 22px;
+}
+
+.section-heading h2 {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.section-heading span {
+  color: var(--gold);
+}
+
+.badge {
+  color: var(--gold);
+  border: 1px solid rgba(216,182,107,0.3);
+  padding: 6px 12px;
+  border-radius: 30px;
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+
+.teams {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.team-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 15px;
+  padding: 25px 15px;
+  text-align: center;
+  transition: 0.25s;
+}
+
+.team-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--gold);
+}
+
+.team-number {
+  color: var(--gold);
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+.team-card h3 {
+  font-size: 16px;
+  margin: 15px 0;
+  overflow-wrap: anywhere;
+}
+
+.points {
+  font-size: 32px;
+  font-weight: 800;
+}
+
+.points-label {
+  color: var(--muted);
+  font-size: 10px;
+  letter-spacing: 2px;
+  margin-top: 5px;
+}
+
+.search-box {
+  width: 100%;
+  padding: 16px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  color: white;
+  font-size: 14px;
+  outline: none;
+  margin-bottom: 18px;
+}
+
+.search-box:focus {
+  border-color: var(--gold);
+}
+
+.empty-state {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  padding: 45px 20px;
+  border-radius: 14px;
+  text-align: center;
+}
+
+.empty-state h3 {
+  font-size: 15px;
+  margin-bottom: 10px;
+}
+
+.empty-state p {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+footer {
+  border-top: 1px solid var(--border);
+  text-align: center;
+  padding: 30px 15px;
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 2;
+}
+
+@media (max-width: 600px) {
+  .hero {
+    padding: 60px 10px 45px;
+  }
+
+  .teams {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .team-card {
+    padding: 20px;
+  }
+
+  .nav-label {
+    font-size: 10px;
+  }
+}
